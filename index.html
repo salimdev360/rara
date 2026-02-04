@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - NSHIMIYIMANA Salim, SHYAKA Evode, KWIZERA Eugene</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #333;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover {
+      text-decoration: horizontal;
+    }
+
+    /* Sections */
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+      background-color: #fff;
+      margin-bottom: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #333;
+      text-align: center;
+    }
+
+    /* Portfolio Section */
+    #portfolio {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    #portfolio .project {
+      flex: 1 1 250px;
+      background-color: #eaeaea;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+    
+
+    /* About Section */
+    #about table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    #about table, #about th, #about td {
+      border: 1px solid #ccc;
+    }
+
+    #about th, #about td {
+      padding: 0.8rem;
+      text-align: center;
+    }
+
+    /* Contact Form */
+    #contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    #contact input, #contact textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    #contact button {
+      padding: 0.8rem;
+      border: none;
+      background-color: #333;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #contact button:hover {
+      background-color: #555;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Home</div>
+    
+    
+  </nav>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>My Portfolio</h2>
+    <div class="project">Project 1</div>
+    <div class="project">Project 2</div>
+    <div class="project">Project 3</div>
+    <div class="project">Project 4</div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Gender</th>
+        <th>Age</th>
+        <th>Height (m)</th>
+        <th>Trade</th>
+      </tr>
+      <tr>
+        <td>NSHIMIYIMANA Salim</td>
+        <td>Male</td>
+        <td>Prefer not to say</td>
+        <td>1.74</td>
+        <td>Web Development</td>
+      </tr>
+      <tr>
+        <td>SHYAKA Evode</td>
+        <td>Male</td>
+        <td>Prefer not to say</td>
+        <td>1.73</td>
+        <td>Web Development</td>
+      </tr>
+      <tr>
+        <td>KWIZERA Eugene</td>
+        <td>Male</td>
+        <td>Prefer not to say</td>
+        <td>1.79</td>
+        <td>Web Development</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+</body>
+</html>
